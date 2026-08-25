@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  direction: rtl;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(76, 29, 149, 0.62), rgba(37, 99, 235, 0.55)),
+    url("https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.favorites-hero {
+  text-align: center;
+  color: white;
+  padding: 90px 20px 45px;
+}
+
+.favorites-hero h1 {
+  font-size: 54px;
+  margin-bottom: 12px;
+  text-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+}
+
+.favorites-hero p {
+  font-size: 22px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.favorites-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: auto;
+  padding-bottom: 70px;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.favorite-card {
+  background: rgba(255, 255, 255, 0.96);
+  padding: 35px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.18);
+  transition: 0.3s;
+}
+
+.favorite-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 65px rgba(76, 29, 149, 0.25);
+}
+
+.activity-icon {
+  font-size: 52px;
+  margin-bottom: 15px;
+}
+
+.favorite-card h2 {
+  color: #111827;
+  font-size: 27px;
+  margin-bottom: 16px;
+}
+
+.category,
+.ages {
+  color: #4b5563;
+  font-size: 17px;
+}
+
+.activity-details {
+  text-align: right;
+  background: #f8fafc;
+  border-radius: 18px;
+  padding: 18px;
+  margin: 22px 0;
+  color: #374151;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.remove-btn {
+  width: 100%;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.remove-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+.empty-box {
+  max-width: 650px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 45px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.18);
+}
+
+.empty-box h2 {
+  color: #4c1d95;
+  font-size: 30px;
+}
+
+.empty-box p {
+  color: #4b5563;
+  font-size: 18px;
+}
+
+.empty-box a {
+  display: inline-block;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #22c55e, #06b6d4, #7c3aed);
+  color: white;
+  padding: 14px 26px;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.actions {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.back-btn {
+  display: inline-block;
+  background: #4c1d95;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 750px) {
+  .favorites-hero h1 {
+    font-size: 36px;
+  }
+}

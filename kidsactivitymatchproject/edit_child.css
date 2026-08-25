@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #111827;
+
+  background:
+    linear-gradient(rgba(76, 29, 149, 0.64), rgba(37, 99, 235, 0.58)),
+    url("https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1800&q=80");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.edit-page {
+  min-height: calc(100vh - 90px);
+  padding-bottom: 70px;
+}
+
+.edit-hero {
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px 120px;
+  text-align: center;
+  color: white;
+}
+
+.page-badge {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+  backdrop-filter: blur(8px);
+}
+
+.edit-hero h1 {
+  margin: 0 0 14px;
+  font-size: 50px;
+  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
+}
+
+.edit-hero p {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.7;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+}
+
+.edit-content {
+  width: 92%;
+  max-width: 850px;
+  margin: -85px auto 0;
+  position: relative;
+  z-index: 4;
+}
+
+.edit-card {
+  padding: 42px;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(14px);
+}
+
+.edit-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.edit-card label {
+  display: block;
+  margin-top: 6px;
+  color: #374151;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.edit-card input,
+.edit-card select,
+.edit-card textarea {
+  width: 100%;
+  padding: 15px 17px;
+  border: 2px solid #e5e7eb;
+  border-radius: 17px;
+  outline: none;
+  background: #f8fafc;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  transition: 0.25s;
+}
+
+.edit-card textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.edit-card input:focus,
+.edit-card select:focus,
+.edit-card textarea:focus {
+  border-color: #7c3aed;
+  background: white;
+  box-shadow: 0 0 0 5px rgba(124, 58, 237, 0.13);
+}
+
+.edit-card button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 16px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #22c55e, #06b6d4, #7c3aed);
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 13px 28px rgba(37, 99, 235, 0.26);
+  transition: 0.25s;
+}
+
+.edit-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.34);
+}
+
+.back-link {
+  display: block;
+  margin-top: 20px;
+  color: #4c1d95;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .edit-hero {
+    padding-top: 60px;
+  }
+
+  .edit-hero h1 {
+    font-size: 36px;
+  }
+
+  .edit-content {
+    width: 94%;
+    margin-top: -65px;
+  }
+
+  .edit-card {
+    padding: 28px 22px;
+    border-radius: 26px;
+  }
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>הרשמה - KidsActivityMatch</title>
+
+    <link rel="stylesheet" href="register.css?v=50" />
+  </head>
+
+  <body>
+    <div class="top-brand">
+      <div class="brand-logo">
+        <span class="logo-icon">★</span>
+
+        <span>
+          <strong>KidsActivityMatch</strong>
+          <small>Find the perfect activity</small>
+        </span>
+      </div>
+
+      <a href="index.html" class="home-link"> 🏠 דף הבית </a>
+    </div>
+
+    <div class="bg-circle c1"></div>
+    <div class="bg-circle c2"></div>
+    <div class="bg-circle c3"></div>
+
+    <div class="page">
+      <div class="register-card">
+        <div class="tabs">
+          <a href="login.html" class="tab">התחברות</a>
+          <span class="tab active">הרשמה</span>
+        </div>
+
+        <h2>יצירת חשבון הורה</h2>
+
+        <p class="role-note">
+          הרשמה עצמאית מיועדת להורים בלבד.<br />
+          מדריכים ומנהלים נוצרים על ידי מנהל המערכת.
+        </p>
+
+        <form method="POST" action="register.php">
+          <input type="hidden" name="role" value="parent" />
+
+          <label for="name">שם מלא</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="הכנס שם מלא"
+            required
+          />
+
+          <label for="email">אימייל</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+          />
+
+          <label>סיסמה</label>
+
+          <div class="password-box">
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="הכנס סיסמה"
+              required
+            />
+
+            <span class="toggle-password" onclick="togglePassword()"> 👁️ </span>
+          </div>
+
+          <button type="submit">צור חשבון הורה</button>
+        </form>
+
+        <p class="login-link">
+          כבר יש לך חשבון?
+          <a href="login.html">לחץ כאן להתחברות</a>
+        </p>
+      </div>
+    </div>
+
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const msg = params.get("msg");
+
+      if (msg === "email_exists") {
+        alert("האימייל כבר קיים במערכת.");
+      }
+
+      if (msg === "missing_fields") {
+        alert("יש למלא את כל השדות.");
+      }
+
+      if (msg === "invalid_email") {
+        alert("כתובת האימייל אינה תקינה.");
+      }
+
+      if (msg === "short_password") {
+        alert("הסיסמה חייבת להכיל לפחות 6 תווים.");
+      }
+
+      if (msg === "error") {
+        alert("אירעה שגיאה בהרשמה. נסה שוב.");
+      }
+
+      function togglePassword() {
+        const password = document.getElementById("password");
+
+        if (password.type === "password") {
+          password.type = "text";
+        } else {
+          password.type = "password";
+        }
+      }
+    </script>
+  </body>
+</html>

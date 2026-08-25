@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>הוספת ילד</title>
+
+    <link rel="stylesheet" href="parent_nav.css?v=11" />
+    <link rel="stylesheet" href="add_child.css?v=11" />
+  </head>
+
+  <body>
+    <div class="parent-navbar">
+      <div class="parent-logo">🌟 KidsActivityMatch</div>
+
+      <div class="parent-menu">
+        <a href="home.php">🏠 דף הבית</a>
+        <a href="add_child.html" class="active">➕ הוספת ילד</a>
+        <a href="my_children.php">👨‍👩‍👧 הילדים שלי</a>
+        <a href="match_activities.php">🎯 התאמת חוגים</a>
+        <a href="my_favorites.php">⭐ מועדפים</a>
+        <a href="logout.php" class="logout">🚪 התנתקות</a>
+      </div>
+    </div>
+
+    <div class="add-child-page">
+      <div class="parent-container">
+        <div class="hero-add-child">
+          <div>
+            <h1>👦 הוספת ילד</h1>
+
+            <p>הוסף את פרטי הילד כדי שנוכל למצוא עבורו את החוג המתאים ביותר.</p>
+          </div>
+        </div>
+        <div class="card">
+          <form method="POST" action="add_child.php">
+            <label>שם הילד</label>
+            <input type="text" name="name" required />
+
+            <label>גיל</label>
+            <input type="number" name="age" min="1" max="18" required />
+
+            <label>מגדר</label>
+            <select name="gender" required>
+              <option value="">בחר</option>
+              <option value="זכר">זכר</option>
+              <option value="נקבה">נקבה</option>
+            </select>
+
+            <label>תחומי עניין</label>
+            <input
+              type="text"
+              name="interests"
+              placeholder="כדורגל, מוזיקה, שחייה"
+            />
+
+            <label>עיר</label>
+            <input type="text" name="city" placeholder="ירכא" />
+
+            <label>הערות</label>
+            <textarea name="notes" rows="4"></textarea>
+
+            <button type="submit">💾 שמור ילד</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+
+      if (params.get("msg") === "missing_fields") {
+        alert("יש למלא את כל שדות החובה.");
+      }
+
+      if (params.get("msg") === "error") {
+        alert("אירעה שגיאה. נסה שוב.");
+      }
+    </script>
+  </body>
+</html>

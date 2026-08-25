@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  direction: rtl;
+  font-family: Arial, sans-serif;
+  background: #f8f4ff;
+}
+
+.add-child-page {
+  min-height: calc(100vh - 90px);
+  padding: 80px 20px;
+  background:
+    linear-gradient(rgba(76, 29, 149, 0.65), rgba(37, 99, 235, 0.55)),
+    url("https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-add-child {
+  text-align: center;
+  color: white;
+  margin-bottom: 35px;
+}
+
+.hero-add-child h1 {
+  font-size: 52px;
+  margin-bottom: 12px;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+.hero-add-child p {
+  font-size: 21px;
+  line-height: 1.7;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.card {
+  max-width: 650px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.22);
+}
+
+.card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card label {
+  font-weight: bold;
+  color: #111827;
+  font-size: 16px;
+}
+
+.card input,
+.card select,
+.card textarea {
+  width: 100%;
+  padding: 15px 17px;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 15px;
+  outline: none;
+  background: #f9fafb;
+}
+
+.card input:focus,
+.card select:focus,
+.card textarea:focus {
+  background: white;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 5px rgba(124, 58, 237, 0.12);
+}
+
+.card button {
+  margin-top: 18px;
+  padding: 16px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #22c55e, #06b6d4, #7c3aed);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}

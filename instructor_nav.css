@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.instructor-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.instructor-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0f766e;
+  white-space: nowrap;
+}
+
+.instructor-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.instructor-menu a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: bold;
+  padding: 11px 17px;
+  border-radius: 18px;
+  transition: 0.25s;
+}
+
+.instructor-menu a:hover,
+.instructor-menu .active {
+  background: linear-gradient(135deg, #14b8a6, #06b6d4, #2563eb);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.instructor-menu .logout {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.instructor-menu .logout:hover {
+  background: #dc2626;
+  color: white;
+}
+
+@media (max-width: 850px) {
+  .instructor-navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .instructor-menu {
+    justify-content: center;
+  }
+}

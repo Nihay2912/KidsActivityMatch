@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  direction: rtl;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(13, 148, 136, 0.62), rgba(37, 99, 235, 0.55)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 75px 0;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 54px;
+  margin-bottom: 12px;
+  text-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+}
+
+.header p {
+  font-size: 22px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.activities-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 26px;
+}
+
+.activity-card,
+.empty {
+  background: rgba(255, 255, 255, 0.96);
+  padding: 35px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.18);
+  transition: 0.3s;
+}
+
+.activity-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 65px rgba(13, 148, 136, 0.28);
+}
+
+.activity-icon {
+  font-size: 54px;
+  margin-bottom: 15px;
+}
+
+.activity-card h3 {
+  margin: 10px 0 18px;
+  color: #111827;
+  font-size: 25px;
+}
+
+.activity-card p {
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.card-actions {
+  margin-top: 22px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 12px 22px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.edit-btn {
+  background: #2563eb;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.actions {
+  margin-top: 38px;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #14b8a6, #06b6d4, #2563eb);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 6px;
+}
+
+.btn.secondary {
+  background: #020617;
+}
+
+.empty {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.empty h3 {
+  color: #0f766e;
+  font-size: 30px;
+}
+
+.empty p {
+  color: #4b5563;
+  font-size: 18px;
+}

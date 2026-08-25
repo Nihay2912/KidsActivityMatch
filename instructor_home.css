@@ -1,0 +1,71 @@
+body {
+  background:
+    linear-gradient(rgba(13, 148, 136, 0.62), rgba(37, 99, 235, 0.55)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.instructor-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 0;
+}
+
+.instructor-title {
+  text-align: center;
+  color: white;
+  margin-bottom: 45px;
+}
+
+.instructor-title h1 {
+  font-size: 56px;
+  margin-bottom: 12px;
+  text-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+}
+
+.instructor-title p {
+  font-size: 22px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.instructor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 26px;
+}
+
+.instructor-card {
+  background: rgba(255, 255, 255, 0.96);
+  min-height: 230px;
+  border-radius: 30px;
+  padding: 38px 25px;
+  text-align: center;
+  text-decoration: none;
+  color: #111827;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.18);
+  transition: 0.3s;
+}
+
+.instructor-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 65px rgba(13, 148, 136, 0.28);
+}
+
+.card-icon {
+  font-size: 56px;
+  margin-bottom: 18px;
+}
+
+.instructor-card h2 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.instructor-card p {
+  color: #4b5563;
+  font-size: 17px;
+  line-height: 1.7;
+}

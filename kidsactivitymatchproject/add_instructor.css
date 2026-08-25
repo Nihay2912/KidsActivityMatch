@@ -1,0 +1,64 @@
+.admin-form {
+  background: rgba(255, 255, 255, 0.96);
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 38px;
+  border-radius: 30px;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.18);
+}
+
+.admin-form label {
+  display: block;
+  margin: 16px 0 8px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.admin-form input,
+.admin-form select {
+  width: 100%;
+  padding: 15px 17px;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  font-size: 15px;
+  background: #f9fafb;
+  outline: none;
+}
+
+.admin-form input:focus,
+.admin-form select:focus {
+  background: white;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 5px rgba(124, 58, 237, 0.13);
+}
+
+.save-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 16px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #7c3aed, #2563eb, #06b6d4);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+}
+
+.message {
+  max-width: 580px;
+  margin: 0 auto 18px;
+  padding: 15px;
+  border-radius: 16px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.message.error {
+  background: #fee2e2;
+  color: #dc2626;
+}

@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.7), rgba(76, 29, 149, 0.58)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.admin-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4c1d95;
+  white-space: nowrap;
+}
+
+.admin-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-menu a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: bold;
+  padding: 11px 17px;
+  border-radius: 18px;
+  transition: 0.25s;
+}
+
+.admin-menu a:hover,
+.admin-menu .active {
+  background: linear-gradient(135deg, #7c3aed, #2563eb, #06b6d4);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.admin-menu .logout {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.admin-menu .logout:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.admin-hero {
+  text-align: center;
+  color: white;
+  padding: 80px 20px 45px;
+}
+
+.admin-hero h1 {
+  font-size: 56px;
+  margin-bottom: 12px;
+  text-shadow: 0 5px 18px rgba(0, 0, 0, 0.38);
+}
+
+.admin-hero p {
+  font-size: 22px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.container {
+  width: 94%;
+  max-width: 1450px;
+  margin: auto;
+  padding-bottom: 70px;
+}
+
+.table-box {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 30px;
+  overflow-x: auto;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.22);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1150px;
+}
+
+th {
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: white;
+  padding: 18px 14px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+td {
+  padding: 16px 14px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  color: #111827;
+  font-size: 15px;
+}
+
+tr:hover td {
+  background: #f8fafc;
+}
+
+.approval {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.approval.מאושר {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.approval.נדחה {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.approval.ממתין {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.approve-btn,
+.reject-btn {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  margin: 3px;
+  white-space: nowrap;
+}
+
+.approve-btn {
+  background: #16a34a;
+}
+
+.reject-btn {
+  background: #dc2626;
+}
+
+.actions {
+  margin-top: 35px;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: #020617;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 850px) {
+  .admin-navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .admin-menu {
+    justify-content: center;
+  }
+
+  .admin-hero h1 {
+    font-size: 36px;
+  }
+}
